@@ -36,6 +36,7 @@ export async function getEducationData() {
   return data;
 }
 
+//functionality for buttlon click analytics
 export async function recordButtonClick(buttonId){
   const { error } = await supabase.rpc('increment_button_click', {
     p_button_id: buttonId
